@@ -4,11 +4,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashvicoderbca/-LEETCODE-DSA-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0724-find-pivot-index](https://github.com/yashvicoderbca/-LEETCODE-DSA-SOLUTION/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yashvicoderbca/-LEETCODE-DSA-SOLUTION/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Binary Search
 |  |
 | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/yashvicoderbca/-LEETCODE-DSA-SOLUTION/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yashvicoderbca/-LEETCODE-DSA-SOLUTION/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
 |  |
